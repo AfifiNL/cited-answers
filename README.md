@@ -71,7 +71,8 @@ make serve
 ```
 
 No Docker? `make install-localpg` installs a pip-packaged PostgreSQL 16 with pgvector that the
-integration tests start on their own (`make test-pg`).
+integration tests start on their own (`make test-pg`). That package has no builds for Python 3.13
+or newer, so run `export UV_PYTHON=3.12` first if uv picks a newer one.
 
 ### API
 
